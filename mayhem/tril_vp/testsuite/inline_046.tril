@@ -1,0 +1,1 @@
+(method return=Int32 args=[Int64]  (block    (ireturn      (l2i        (lload parm=0) ) ) ) )

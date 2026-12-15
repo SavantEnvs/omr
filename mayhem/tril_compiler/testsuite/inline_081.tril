@@ -1,0 +1,1 @@
+(method name="foo" return="Int8" args=["Int32", "Int64"] (block (breturn (bconst 3))))

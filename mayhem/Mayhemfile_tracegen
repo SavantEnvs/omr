@@ -1,0 +1,9 @@
+project: savantenvs/omr
+target: tracegen
+cmds:
+  - cmd: /mayhem/fuzz_tracegen
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tracegen/testsuite

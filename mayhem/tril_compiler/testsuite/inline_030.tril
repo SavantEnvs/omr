@@ -1,0 +1,1 @@
+(method return=Int32 args=[Address, Address, Int64]  (block    (ireturn      (arraycmp address=0 args=[Address, Address]        (aload parm=0)        (aload parm=1)        (lload parm=2)))))

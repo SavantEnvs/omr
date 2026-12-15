@@ -1,0 +1,1 @@
+(method return=Int16 args=[Int32, Int16, Int16]  (block    (ireturn      (s2i        (sselect          (iload parm=0)          (sload parm=1)          (sload parm=2))))))

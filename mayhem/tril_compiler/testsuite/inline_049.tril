@@ -1,0 +1,1 @@
+(method return=Double args=[Int32]  (block    (dreturn      (i2d        (iload parm=0) ) ) ) )

@@ -1,0 +1,1 @@
+(method return=Address (block (areturn (aiadd (aconst 1) (iconst 4)))))
