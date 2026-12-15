@@ -1,0 +1,1 @@
+(method return=Int32 (block (ireturn (scmpeq (sconst 1) (sconst 3)))))

@@ -1,0 +1,1 @@
+(method return=Int32 args=[Int16]  (block    (ireturn      (su2i        (sload parm=0) ) ) ) )

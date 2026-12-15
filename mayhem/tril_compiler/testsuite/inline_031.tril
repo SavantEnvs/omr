@@ -1,0 +1,1 @@
+(method return=Int64 args=[Address, Address, Int64]  (block    (lreturn      (arraycmplen address=0 args=[Address, Address]        (aload parm=0)        (aload parm=1)        (lload parm=2)))))

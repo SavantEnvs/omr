@@ -1,0 +1,1 @@
+(method return=Int32 (block (ireturn (bconst 1) )))

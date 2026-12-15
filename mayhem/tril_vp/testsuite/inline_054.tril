@@ -1,0 +1,1 @@
+(method return=Int64 args=[Double]  (block    (lreturn      (d2l        (dload parm=0) ) ) ) )

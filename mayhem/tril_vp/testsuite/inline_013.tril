@@ -1,0 +1,1 @@
+(method return=Int32 (block (ireturn (acmpeq (iconst 4) (aconst 4)))))

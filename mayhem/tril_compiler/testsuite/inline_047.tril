@@ -1,0 +1,1 @@
+(method return=Float args=[Int32]  (block    (freturn      (i2f        (iload parm=0) ) ) ) )
