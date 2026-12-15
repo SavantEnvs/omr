@@ -1,0 +1,1 @@
+(method return=Int32 args=[Int8]  (block    (ireturn      (bu2i        (bload parm=0) ) ) ) )

@@ -1,0 +1,10 @@
+project: savantenvs/omr
+target: hookgen
+cmds:
+  - cmd: /mayhem/hookgen-afl @@
+    afl: true
+    filepath: input.hdf
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hookgen/testsuite

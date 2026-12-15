@@ -1,0 +1,1 @@
+(method return=Int32 (block (ireturn (lcmpeq (lconst 1) (lconst 3)))))(method return=Int32 (block (ireturn (sconst 1) )))

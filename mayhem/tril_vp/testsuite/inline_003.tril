@@ -1,0 +1,1 @@
+(method return=Int32 args=[Int32]  (block name="entry"    (lookup      (iload parm=0)      (case target="default")      (case value=42 target="case42")))  (block name="case42"    (ireturn (iconst 1)))  (block name="default"    (ireturn (iconst 0))))

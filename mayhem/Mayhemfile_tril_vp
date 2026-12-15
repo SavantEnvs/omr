@@ -1,0 +1,9 @@
+project: savantenvs/omr
+target: tril_vp
+cmds:
+  - cmd: /mayhem/fuzz_tril_vp
+    libfuzzer: true
+    timeout: 10
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tril_vp/testsuite
